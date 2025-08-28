@@ -1,0 +1,31 @@
+{
+    "window":{
+        "title": "Vault Manager GUI",
+        "icon":"icon/main.png",
+        "background":"background/bg1.jpg",
+        "width":600,
+        "height":400
+    },
+    "font":{
+        "title":{
+            "family": "Ubuntu",
+            "size": 24
+        },
+        "h1":{
+            "family": "Ubuntu",
+            "size": 18
+        },
+        "h2":{
+            "family": "Ubuntu",
+            "size": 16
+        },
+        "h3":{
+            "family": "Ubuntu",
+            "size": 14
+        },
+        "body":{
+            "family": "Ubuntu",
+            "size": 11
+        }
+    }
+}
